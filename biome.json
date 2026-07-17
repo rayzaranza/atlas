@@ -23,6 +23,11 @@
       "quoteStyle": "double"
     }
   },
+  "html": {
+    "formatter": {
+      "enabled": true
+    }
+  },
   "css": {
     "formatter": {
       "enabled": true
