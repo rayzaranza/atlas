@@ -1,0 +1,20 @@
+{
+  "name": "atlas",
+  "private": true,
+  "version": "0.1.0",
+  "author": "@rayzaranza",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pingo-ui": "file:../pingo"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.4",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}
